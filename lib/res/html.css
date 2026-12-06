@@ -291,7 +291,7 @@ abbr[title], acronym[title] {
 
 ul, menu, dir {
   display: block;
-  list-style-type: disc;
+  list-style-type: square;
   margin: 1em 0;
   padding-left: 40px;
 }
